@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "feeding",
+    "name": "수유 준비물",
+    "icon": "🍼",
+    "order": 1,
+    "intro": "수유 방식(모유·혼합·분유)에 따라 준비물이 크게 달라집니다. 출산 전에는 최소한만 갖추고, 아기가 태어난 뒤 실제 수유량과 젖병 적응을 보며 추가로 구매하는 것이 낭비를 줄이는 방법입니다. 특히 젖병·젖꼭지는 아기마다 선호가 달라 처음부터 대량 구매하지 않는 것을 권합니다.",
+    "tips": [
+      "젖병은 신생아용 작은 용량(150ml 안팎) 2~3개로 시작해, 아기가 잘 빨면 같은 브랜드로 늘리세요.",
+      "완모 계획이어도 젖병 1~2개, 소량 분유는 비상용으로 준비해두면 안심입니다.",
+      "젖꼭지는 개월수·수유 속도에 따라 단계가 나뉘므로 신생아 단계(SS/1단계)부터."
+    ],
+    "items": [
+      { "name": "신생아용 젖병 (150ml 안팎)", "essential": true, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "신생아는 한 번에 적게 먹으므로 작은 용량부터. PPSU·유리 재질이 열탕/스팀 소독에 강합니다. 2~3개로 시작하세요.", "productKey": "bottle_newborn", "coupangSearch": "신생아 젖병 150ml" },
+      { "name": "젖병 소독기 (스팀·UV)", "essential": false, "priceRange": "5만~15만원대", "when": "출산 전", "desc": "매 수유마다 소독이 필요한 초기에 손을 크게 덜어줍니다. 열탕 소독으로 대체 가능해 필수는 아니지만 만족도가 높은 품목.", "productKey": "sterilizer", "coupangSearch": "젖병 소독기 스팀" },
+      { "name": "젖병 세척솔·젖꼭지솔 세트", "essential": true, "priceRange": "5천~1만원대", "when": "출산 전", "desc": "젖병 안쪽과 젖꼭지 구멍까지 닦는 전용 솔. 위생 직결 품목이라 초기부터 필요합니다.", "productKey": "bottle_brush", "coupangSearch": "젖병 세척솔 세트" },
+      { "name": "분유 (신생아 1단계)", "essential": false, "priceRange": "2만~4만원대", "when": "출산 후", "desc": "완모 여부가 정해지기 전이라 소용량 1통만. 아기가 특정 분유에 트러블이 있을 수 있어 대량 구매는 피하세요.", "productKey": "formula_stage1", "coupangSearch": "신생아 분유 1단계" },
+      { "name": "수유쿠션", "essential": false, "priceRange": "2만~5만원대", "when": "출산 전", "desc": "장시간 수유 시 팔·허리 부담을 줄여줍니다. 모유수유 계획이라면 만족도가 특히 높습니다.", "productKey": "nursing_pillow", "coupangSearch": "수유쿠션" },
+      { "name": "손수건·거즈 (30장 안팎)", "essential": true, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "수유 후 트림·침·분수토 대비로 하루에도 여러 장 씁니다. 넉넉히 준비하면 요긴합니다.", "productKey": "gauze_towel", "coupangSearch": "신생아 거즈 손수건" }
+    ]
+  },
+  {
+    "slug": "diaper",
+    "name": "기저귀·배변 준비물",
+    "icon": "🧷",
+    "order": 2,
+    "intro": "기저귀는 아기 몸무게와 피부에 맞춰 브랜드를 바꾸는 경우가 많아, 출산 전에는 신생아(넘버1) 사이즈를 1~2팩만 준비하는 것이 정석입니다. 신생아는 하루 10회 이상 갈기도 하므로 물티슈 소비가 매우 큽니다. 기저귀갈이대는 필수가 아니며, 방수패드로 대체할 수 있습니다.",
+    "tips": [
+      "출산 전 기저귀 대량 구매는 금물 — 아기 피부 트러블·사이즈 업으로 남을 수 있습니다.",
+      "물티슈는 소비량이 크므로 초기부터 박스로 준비해도 좋습니다(무향·엠보싱 선호).",
+      "배꼽이 떨어지기 전에는 신생아 전용(배꼽 컷) 기저귀가 편합니다."
+    ],
+    "items": [
+      { "name": "신생아 기저귀 (넘버1)", "essential": true, "priceRange": "3만~5만원대(박스)", "when": "출산 전", "desc": "가장 작은 사이즈로 1~2팩만 먼저. 아기 체중이 빠르게 늘어 사이즈가 금방 바뀝니다.", "productKey": "diaper_nb", "coupangSearch": "신생아 기저귀 1단계" },
+      { "name": "아기 물티슈 (엠보싱·무향)", "essential": true, "priceRange": "2만~4만원대(박스)", "when": "출산 전", "desc": "하루 소비량이 많아 박스 단위로 준비. 피부 자극이 적은 무향·순수 정제수 제품을 권합니다.", "productKey": "baby_wipes", "coupangSearch": "아기 물티슈 엠보싱" },
+      { "name": "방수요·방수패드", "essential": true, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "기저귀 교체·분수토로부터 매트리스를 보호. 여러 장 두고 돌려 쓰면 편합니다.", "productKey": "waterproof_pad", "coupangSearch": "아기 방수요 패드" },
+      { "name": "기저귀 크림 (발진 예방)", "essential": false, "priceRange": "1만~2만원대", "when": "출산 후", "desc": "엉덩이 발진이 시작될 때 사용. 미리 1개 두면 급할 때 유용합니다.", "productKey": "diaper_cream", "coupangSearch": "기저귀 발진 크림" },
+      { "name": "기저귀 휴지통 (냄새차단)", "essential": false, "priceRange": "3만~6만원대", "when": "출산 전", "desc": "냄새를 밀봉해 실내 쾌적도를 높입니다. 일반 휴지통+비닐로 대체 가능해 선택 품목.", "productKey": "diaper_pail", "coupangSearch": "기저귀 휴지통 냄새차단" }
+    ]
+  },
+  {
+    "slug": "sleep",
+    "name": "수면 준비물",
+    "icon": "🛏️",
+    "order": 3,
+    "intro": "안전한 수면 환경은 준비물 중에서도 가장 신경 써야 할 부분입니다. 미국소아과학회(AAP)는 딱딱하고 평평한 표면, 푹신한 침구·베개·인형을 치운 수면을 권고합니다. 신생아 시기 속싸개(스와들)는 모로반사를 줄여 잠을 돕지만, 아기가 뒤집기 시작하면 사용을 중단해야 합니다.",
+    "tips": [
+      "신생아는 베개가 필요 없습니다. 평평한 매트리스가 안전합니다.",
+      "속싸개는 뒤집기 시작(보통 3~4개월) 전까지만 사용하세요.",
+      "실내 적정 온·습도(약 22~24℃, 40~60%)를 위해 온습도계를 두면 관리가 쉽습니다."
+    ],
+    "items": [
+      { "name": "아기 침대 또는 범퍼침대", "essential": false, "priceRange": "5만~30만원대", "when": "출산 전", "desc": "부모 침대와 분리된 안전한 수면 공간. 바닥에서 재우거나 함께 자면 필수는 아니지만, 낙상·눌림 방지에 도움이 됩니다.", "productKey": "baby_bed", "coupangSearch": "아기 침대 범퍼침대" },
+      { "name": "속싸개·스와들 (2~3장)", "essential": true, "priceRange": "1만~3만원대", "when": "출산 전", "desc": "모로반사(깜짝 놀람)를 줄여 신생아 수면을 돕습니다. 세탁 주기를 고려해 2~3장 준비하세요.", "productKey": "swaddle", "coupangSearch": "신생아 속싸개 스와들" },
+      { "name": "아기 이불·수면조끼", "essential": false, "priceRange": "2만~4만원대", "when": "출산 후", "desc": "덮는 이불 대신 입는 형태의 수면조끼가 얼굴 덮임 위험이 적어 안전합니다.", "productKey": "sleep_sack", "coupangSearch": "아기 수면조끼 스와들업" },
+      { "name": "온습도계", "essential": false, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "신생아 방의 온·습도 관리는 감기·수면에 직접 영향을 줍니다. 저렴하지만 체감 만족도가 큽니다.", "productKey": "thermo_hygrometer", "coupangSearch": "디지털 온습도계" },
+      { "name": "모빌", "essential": false, "priceRange": "2만~5만원대", "when": "출산 후", "desc": "생후 1개월 무렵부터 시각 자극과 달래기에 도움. 급하지 않아 출산 후 구매해도 됩니다.", "productKey": "mobile", "coupangSearch": "신생아 모빌" }
+    ]
+  },
+  {
+    "slug": "outing",
+    "name": "외출 준비물",
+    "icon": "🚼",
+    "order": 4,
+    "intro": "카시트는 병원에서 퇴원할 때부터 법적으로도 필요한 품목이라 출산 전에 반드시 준비해야 합니다(6세 미만 카시트 의무). 유모차·아기띠는 생활 패턴에 따라 우선순위가 다르니, 자차 이동이 많으면 카시트+아기띠, 도보·대중교통이 많으면 유모차를 먼저 고려하세요.",
+    "tips": [
+      "카시트는 퇴원 첫날부터 필요 — 신생아용(바구니형) 또는 신생아 겸용을 출산 전 설치.",
+      "유모차는 디럭스(신생아부터)와 절충형(가벼움)이 갈리므로 동선에 맞춰 선택.",
+      "아기띠는 목을 못 가누는 신생아에게는 넥서포트가 있는 제품을."
+    ],
+    "items": [
+      { "name": "카시트 (신생아 겸용)", "essential": true, "priceRange": "10만~40만원대", "when": "출산 전", "desc": "퇴원 순간부터 법적으로 필요한 필수품. 신생아용 인서트가 포함된 제품을 출산 전에 설치해두세요.", "productKey": "car_seat", "coupangSearch": "신생아 카시트" },
+      { "name": "유모차", "essential": false, "priceRange": "15만~80만원대", "when": "출산 전", "desc": "외출 빈도가 높다면 우선순위. 신생아부터 쓰려면 완전 눕힘(플랫)이 되는 제품을 확인하세요.", "productKey": "stroller", "coupangSearch": "신생아 유모차" },
+      { "name": "아기띠 (넥서포트)", "essential": false, "priceRange": "5만~20만원대", "when": "출산 후", "desc": "짧은 외출·집안 달래기에 유용. 목을 못 가누는 시기엔 머리 받침이 있는 제품을 고르세요.", "productKey": "baby_carrier", "coupangSearch": "신생아 아기띠" },
+      { "name": "기저귀 가방", "essential": false, "priceRange": "3만~8만원대", "when": "출산 후", "desc": "외출 시 기저귀·물티슈·여벌옷을 담는 수납. 일반 가방으로 대체 가능해 선택 품목.", "productKey": "diaper_bag", "coupangSearch": "기저귀 가방 백팩" },
+      { "name": "겉싸개·외출용 담요", "essential": true, "priceRange": "1만~3만원대", "when": "출산 전", "desc": "퇴원·외출 시 아기를 감싸 체온을 지킵니다. 계절에 맞는 두께로 1장은 필요합니다.", "productKey": "outing_blanket", "coupangSearch": "신생아 겉싸개" }
+    ]
+  },
+  {
+    "slug": "bath",
+    "name": "목욕·위생 준비물",
+    "icon": "🛁",
+    "order": 5,
+    "intro": "신생아는 피부가 얇고 예민해 전용 세정·보습 제품이 필요합니다. 배꼽이 떨어지기 전에는 통목욕 대신 부분 세척을 하는 경우가 많고, 목욕은 매일 하지 않아도 됩니다. 손발톱 가위·체온계처럼 작지만 자주 쓰는 위생용품을 빠뜨리지 마세요.",
+    "tips": [
+      "신생아 세정제·로션은 무향·저자극(약산성) 제품을.",
+      "목욕은 주 2~3회로도 충분하며, 물 온도는 팔꿈치로 확인(약 37~38℃).",
+      "체온계는 비접촉식/고막용이 재기 편하지만, 신생아는 정확도 위해 겨드랑이용도 고려."
+    ],
+    "items": [
+      { "name": "아기 욕조", "essential": true, "priceRange": "2만~5만원대", "when": "출산 전", "desc": "신생아를 안전하게 받쳐주는 전용 욕조. 신생아 지지대가 있는 형태가 목욕 부담을 줄여줍니다.", "productKey": "bath_tub", "coupangSearch": "신생아 욕조" },
+      { "name": "신생아 세정제·로션 세트", "essential": true, "priceRange": "1만~3만원대", "when": "출산 전", "desc": "머리부터 몸까지 쓰는 올인원 워시와 보습 로션. 무향·저자극 제품이 트러블을 줄입니다.", "productKey": "bath_wash", "coupangSearch": "신생아 워시 로션 세트" },
+      { "name": "목욕타월·가제손수건", "essential": true, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "부드러운 순면 타월로 물기를 닦아줍니다. 후드형 배스타월이 체온 유지에 좋습니다.", "productKey": "bath_towel", "coupangSearch": "신생아 배스타월 후드" },
+      { "name": "체온계 (비접촉·고막)", "essential": true, "priceRange": "2만~5만원대", "when": "출산 전", "desc": "발열은 신생아에게 응급 신호가 될 수 있어 반드시 필요합니다. 빠르게 잴 수 있는 제품을 권합니다.", "productKey": "thermometer", "coupangSearch": "아기 체온계 비접촉" },
+      { "name": "손발톱 가위·손톱깎이", "essential": true, "priceRange": "5천~1만원대", "when": "출산 전", "desc": "신생아 손톱은 빨리 자라 얼굴을 긁습니다. 끝이 둥근 전용 가위가 안전합니다.", "productKey": "nail_scissors", "coupangSearch": "신생아 손톱가위" }
+    ]
+  },
+  {
+    "slug": "clothing",
+    "name": "배냇·의류 준비물",
+    "icon": "👕",
+    "order": 6,
+    "intro": "신생아 옷은 금방 작아지므로 신생아 사이즈(50~60)를 최소한만 준비하고, 세탁 주기에 맞춰 배냇저고리·우주복 위주로 갖춥니다. 새 옷은 아기 피부를 위해 한 번 세탁 후 입히는 것이 좋습니다. 계절에 따라 두께·손싸개 유무가 달라집니다.",
+    "tips": [
+      "신생아 사이즈는 금방 지나가니 배냇저고리·우주복 각 3~5벌 정도로.",
+      "새 배냇옷은 입히기 전 아기 전용 세제로 한 번 세탁하세요.",
+      "손싸개는 얼굴 긁힘 방지에 유용하지만 오래 쓰진 않습니다."
+    ],
+    "items": [
+      { "name": "배냇저고리 (3~5벌)", "essential": true, "priceRange": "1만~3만원대", "when": "출산 전", "desc": "신생아가 가장 많이 입는 기본 상의. 끈으로 여며 입고 벗기기 편합니다. 세탁 고려해 여러 벌 준비.", "productKey": "baenat", "coupangSearch": "배냇저고리 신생아" },
+      { "name": "우주복·바디슈트 (3~5벌)", "essential": true, "priceRange": "2만~5만원대", "when": "출산 전", "desc": "온몸을 감싸는 올인원 형태로 외출·수면에 두루 쓰입니다. 계절에 맞는 두께로 준비하세요.", "productKey": "bodysuit", "coupangSearch": "신생아 우주복 바디슈트" },
+      { "name": "손싸개·발싸개", "essential": false, "priceRange": "5천~1만원대", "when": "출산 전", "desc": "얼굴 긁힘 방지와 체온 유지에 도움. 사용 기간이 짧아 소량만.", "productKey": "mitten", "coupangSearch": "신생아 손싸개 발싸개" },
+      { "name": "아기 전용 세제", "essential": true, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "신생아 피부 자극을 줄인 저자극 세제. 새 옷 세탁부터 필요합니다.", "productKey": "baby_detergent", "coupangSearch": "아기 세제 신생아" },
+      { "name": "모자·양말", "essential": false, "priceRange": "5천~1만원대", "when": "출산 전", "desc": "체온 조절이 미숙한 신생아의 머리·발을 보온. 계절에 맞춰 준비하세요.", "productKey": "hat_socks", "coupangSearch": "신생아 모자 양말" }
+    ]
+  },
+  {
+    "slug": "mom",
+    "name": "산모 준비물",
+    "icon": "🤱",
+    "order": 7,
+    "intro": "출산 후 산모의 회복과 수유를 돕는 물품도 미리 챙겨야 합니다. 출산가방(입원 준비물)은 예정일 2~3주 전에 싸두는 것이 안전합니다. 모유수유를 계획한다면 수유브라·수유패드·유축기가, 회복에는 산모패드·복대가 도움이 됩니다.",
+    "tips": [
+      "출산가방은 예정일 2~3주 전 완비 — 갑작스러운 진통에 대비.",
+      "수유패드·산모패드는 소모품이라 넉넉히.",
+      "유축기는 완모·복직 계획에 따라 필요 여부가 갈립니다(수동/전동)."
+    ],
+    "items": [
+      { "name": "산모패드 (대·중·소)", "essential": true, "priceRange": "1만~2만원대", "when": "출산 전", "desc": "출산 후 오로(분비물)에 대응하는 소모품. 병원·조리원에서도 쓰므로 넉넉히 준비하세요.", "productKey": "mom_pad", "coupangSearch": "산모패드 세트" },
+      { "name": "수유브라·수유패드", "essential": false, "priceRange": "1만~3만원대", "when": "출산 전", "desc": "수유 편의와 젖 새어나옴 대응. 모유수유 계획이라면 준비하세요.", "productKey": "nursing_bra", "coupangSearch": "수유브라 수유패드" },
+      { "name": "유축기 (수동·전동)", "essential": false, "priceRange": "3만~30만원대", "when": "출산 후", "desc": "젖양 조절·비축·복직 대비에 사용. 필요성이 확실할 때 구매해도 늦지 않습니다.", "productKey": "breast_pump", "coupangSearch": "전동 유축기" },
+      { "name": "복대·골반벨트", "essential": false, "priceRange": "1만~3만원대", "when": "출산 후", "desc": "출산 후 복부·골반 지지에 도움. 회복 상태에 맞춰 사용하세요.", "productKey": "belly_band", "coupangSearch": "산후 복대 골반벨트" },
+      { "name": "출산가방 세트", "essential": true, "priceRange": "3만~8만원대", "when": "출산 전", "desc": "입원 시 필요한 세면·의류·서류를 담는 가방. 예정일 전 미리 싸두면 안심입니다.", "productKey": "hospital_bag", "coupangSearch": "출산가방 준비물 세트" }
+    ]
+  },
+  {
+    "slug": "safety",
+    "name": "안전·기타 준비물",
+    "icon": "🧸",
+    "order": 8,
+    "intro": "당장 신생아 시기에 필수는 아니지만, 육아 편의와 안전을 크게 높여주는 품목들입니다. 홈캠(베이비모니터)은 아기를 다른 방에서도 살필 수 있게 해주고, 젖병 워머·손소독제 등은 밤중 수유와 위생 관리를 편하게 합니다. 콘센트 커버·모서리 보호대는 아기가 기어다니기 시작하면 필요합니다.",
+    "tips": [
+      "홈캠은 야간 수유·수면 확인에 만족도가 높은 품목.",
+      "모서리 보호대·콘센트 커버는 기어다니기(6~9개월) 무렵 준비해도 충분.",
+      "가습기는 건조한 계절·환절기 신생아 호흡에 도움."
+    ],
+    "items": [
+      { "name": "베이비모니터·홈캠", "essential": false, "priceRange": "3만~15만원대", "when": "출산 후", "desc": "다른 방에서도 아기 상태·울음을 확인. 야간 수면 관리에 만족도가 높습니다.", "productKey": "baby_monitor", "coupangSearch": "베이비모니터 홈캠" },
+      { "name": "젖병 워머·보온병", "essential": false, "priceRange": "2만~5만원대", "when": "출산 후", "desc": "밤중 수유 시 분유·모유를 빠르게 데웁니다. 있으면 편한 선택 품목.", "productKey": "bottle_warmer", "coupangSearch": "젖병 워머" },
+      { "name": "가습기", "essential": false, "priceRange": "3만~8만원대", "when": "출산 후", "desc": "건조한 실내에서 신생아 호흡·피부를 돕습니다. 세척이 쉬운 제품을 권합니다.", "productKey": "humidifier", "coupangSearch": "아기 가습기" },
+      { "name": "콘센트 커버·모서리 보호대", "essential": false, "priceRange": "5천~1만원대", "when": "출산 후", "desc": "아기가 기어다니기 시작하면 필요한 안전용품. 미리 사두면 급할 때 편합니다.", "productKey": "safety_guard", "coupangSearch": "콘센트 커버 모서리 보호대" },
+      { "name": "아기 손소독제·세정티슈", "essential": false, "priceRange": "1만~2만원대", "when": "출산 후", "desc": "외출·손님맞이 시 위생 관리. 저자극 제품을 고르세요.", "productKey": "hand_sanitizer", "coupangSearch": "아기 손소독제" }
+    ]
+  }
+]

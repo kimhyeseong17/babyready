@@ -1,0 +1,12 @@
+{
+  "name": "babyready",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "출산·육아 준비물 체크리스트 + 계산기 (유틸+쿠팡파트너스 하이브리드, 의존성 0 정적 생성기)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}
